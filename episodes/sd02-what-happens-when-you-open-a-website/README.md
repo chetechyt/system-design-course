@@ -6,7 +6,7 @@
 
 # SD02 · What happens when you open a website?
 
-▶️ **Watch:** coming to the Chetech YouTube channel (link added when it goes live)
+▶️ **Watch:** [What Happens When You Type a URL? (YouTube)](https://youtu.be/ndYNPVfaizQ)
 
 > **In one line:** opening a website feels like one step, but it is a short chain of round trips: find the address (DNS), connect (TCP), make the line private (TLS), ask (HTTP), and build the page from many small answers. Every trip takes time, so fast websites are the ones that make fewer, shorter trips.
 
