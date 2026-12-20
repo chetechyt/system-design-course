@@ -188,7 +188,7 @@ Many people think the padlock means a website is **safe and honest**. It doesn't
 ---
 
 <p align="center">
-⬅️ <a href="https://youtu.be/pzlocMfa_t8">SD01 · What is system design? (video)</a> &nbsp;·&nbsp; <a href="../README.md">All episodes</a> &nbsp;·&nbsp; SD03 · Clients, servers, APIs & stateless design (coming next) ➡️
+⬅️ <a href="../sd01-what-is-system-design/">SD01 · What is system design?</a> &nbsp;·&nbsp; <a href="../README.md">All episodes</a> &nbsp;·&nbsp; SD03 · Clients, servers, APIs & stateless design (coming next) ➡️
 </p>
 
 <p align="center"><sub>© 2026 Chetech · CC BY-NC 4.0 · Scenes in the video marked as illustrations were made with AI image tools.</sub></p>

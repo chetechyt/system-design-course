@@ -35,7 +35,7 @@ From "why do apps crash at 10 a.m.?" all the way to senior-level interview desig
 
 | # | Episode | Level | Status |
 |:--:|:--|:--:|:--:|
-| **SD01** | What is system design? Why do apps break when they get popular? | 🟢 | ✅ [▶️ Watch](https://youtu.be/pzlocMfa_t8) |
+| **SD01** | What is system design? Why do apps break when they get popular? | 🟢 | ✅ [▶️ Watch](https://youtu.be/pzlocMfa_t8) · [📝 Notes](episodes/sd01-what-is-system-design/) |
 | **SD02** | What happens when you open a website? | 🟢 | ✅ [▶️ Watch](https://youtu.be/ndYNPVfaizQ) · [📝 Notes](episodes/sd02-what-happens-when-you-open-a-website/) |
 | **SD03** | Clients, servers, APIs & stateless design | 🟢 | 🎬 Up next |
 | **SD04** | Latency vs throughput | 🟢 | 🔜 Coming |
