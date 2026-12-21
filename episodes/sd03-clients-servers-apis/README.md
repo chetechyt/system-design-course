@@ -150,6 +150,13 @@ The usual answer: **keep the servers stateless, and keep the state in a place bu
 
 <p align="center"><img src="diagrams/15-nothing-is-free.png" width="70%" alt="Nothing is free"/></p>
 
+### 🔍 Going deeper (for senior interviews)
+
+- **Stateless fixes server crashes, not every failure.** Moving the cart out of server memory means a crashed or restarted server loses nothing. The shared store is now the critical piece: if it is slow, down, or its copies lag behind, carts and orders can still go wrong. That's why it gets replicated and monitored.
+- **Retries and duplicate orders.** If the app sends `POST /orders` and the answer gets lost, a retry could place the order twice. Real systems send an **idempotency key** with the request so the server can spot the repeat. (GET is safe to repeat; POST is not, per RFC 9110.)
+- **Tokens and revocation.** A signed token can be checked without a lookup, but many systems still do a quick lookup to see if the token was **revoked** (logout, stolen phone) or to fetch fresh permissions. Short expiry times plus refresh tokens are the usual middle ground.
+- **Everyday REST vs strict REST.** Most "REST APIs" are JSON over HTTP with resource URLs and methods. Fielding's full definition has more constraints (such as hypermedia links, HATEOAS), which many APIs don't follow.
+
 ## ⚠️ Common mix-up: stateless ≠ forgetful app
 
 Many people think **stateless** means the app stores nothing. It doesn't. Your cart, your orders, your account are all still saved. They're just not kept **inside the server that answers you**.
