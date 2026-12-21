@@ -6,7 +6,7 @@
 
 # SD03 · Clients, servers, APIs & stateless design
 
-▶️ **Watch:** What is an API? Client-Server & Stateful vs Stateless Explained (YouTube link coming with the upload)
+▶️ **Watch:** [What is an API? Client-Server & Stateful vs Stateless Explained (YouTube)](https://youtu.be/YpFRT71Gw7g)
 
 > **In one line:** a client asks, a server answers, and the API is the fixed menu of what you can ask for and how. Good servers **forget you on purpose** (stateless): your cart lives in a shared store, your app sends a small ticket with every request, and so any server can answer you, even when one crashes.
 
